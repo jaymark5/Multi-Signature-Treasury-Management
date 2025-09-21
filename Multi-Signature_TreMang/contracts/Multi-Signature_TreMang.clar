@@ -73,7 +73,6 @@
     new-threshold: (optional uint)
   }
 )
-
 ;; Track votes for each proposal
 (define-map proposal-votes 
   { proposal-id: uint, voter: principal }
