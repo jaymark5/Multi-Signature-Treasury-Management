@@ -430,7 +430,6 @@
 (define-read-only (get-current-block)
   (get-current-block-read-only)
 )
-
 (define-read-only (check-proposal-status (proposal-id uint))
   (let ((proposal (map-get? proposals proposal-id)))
     (match proposal
