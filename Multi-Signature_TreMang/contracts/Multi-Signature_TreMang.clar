@@ -243,7 +243,6 @@
 ;; ===========================================
 ;; TREASURY MANAGEMENT FUNCTIONS
 ;; ===========================================
-
 (define-public (propose-transfer (recipient principal) (amount uint) (description (string-ascii 500)))
   (let (
     (current-time (get-current-time))
