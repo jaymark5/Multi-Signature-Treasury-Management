@@ -451,7 +451,6 @@
 ;; ===========================================
 ;; EMERGENCY FUNCTIONS
 ;; ===========================================
-
 (define-public (emergency-pause)
   (begin
     (asserts! (is-signer tx-sender) ERR_NOT_AUTHORIZED)
