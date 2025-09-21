@@ -278,7 +278,6 @@
     (ok proposal-id)
   )
 )
-
 (define-public (vote-proposal (proposal-id uint) (approve bool))
   (let (
     (proposal (unwrap! (map-get? proposals proposal-id) ERR_PROPOSAL_NOT_FOUND))
