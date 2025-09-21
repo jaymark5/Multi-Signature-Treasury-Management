@@ -85,7 +85,6 @@
 ;; ===========================================
 ;; INITIALIZATION
 ;; ===========================================
-
 ;; Initialize contract with deployer as first signer
 (map-set signers CONTRACT_OWNER true)
 (map-set signer-list u1 CONTRACT_OWNER)
